@@ -1,6 +1,6 @@
 package com.steven.backend.user_management.common;
 
-public class ApiResponse {
+public class ApiResponse<T> {
     private boolean success;
     private String message;
     private T data;

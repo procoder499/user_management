@@ -20,7 +20,7 @@ public class GlobalExceptionHandler {
         Map<String, String> errors = new HashMap<>();
         ex.getBindingResult().getFieldErrors()
                 .forEach(error ->
-                        error.put(error.getField(), error.getDefaultMessage())
+                        errors.put(error.getField(), error.getDefaultMessage())
                 );
 
         return ResponseEntity.badRequest().body(
